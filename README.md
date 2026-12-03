@@ -46,10 +46,10 @@ knowledge:
 - 🗻 ANDES: Aplicaciones Neuquinas de Salud (2015 - 2021)
 
 ## Github Usage ~ Status 
-![Sychus github stats](https://github-readme-stats.vercel.app/api?username=sychus&show_icons=true&hide_border=true&theme=dark&private=true)   
+![Sychus github stats](./profile/stats.svg)   
 
 ## Language Usage ~ Status
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sychus&layout=compact&theme=dark&show_icons=true&hide_border=true&private=true)
+![Top Langs](./profile/top-langs.svg)
 
 ## Links where you can find me! 
 [LinkedIn](https://www.linkedin.com/in/hhfernandez/)  
