@@ -35,9 +35,9 @@ knowledge:
 
 🎉 **For Fun**:
 - 💻 Code
-- :running: Run
-- :soccer: Soccer
-- :books: Read
+- 🏋️ Gym
+- ⚽ Soccer
+- 📚 Read
 
 ## Projects
 
